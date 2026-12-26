@@ -16,8 +16,8 @@ pluginManagement {
 
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-    id("xyz.jpenilla.quiet-fabric-loom-repositories") version "1.18.344"
-    id("net.neoforged.moddev.repositories") version "2.0.147"
+    id("xyz.jpenilla.quiet-fabric-loom-repositories") version "1.19.350"
+    id("net.neoforged.moddev.repositories") version "2.0.152"
 }
 
 dependencyResolutionManagement {
